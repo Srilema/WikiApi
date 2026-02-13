@@ -1,0 +1,17 @@
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\WikiApi.exe
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\appsettings.Development.json
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\appsettings.json
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\WikiApi.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\WikiApi.deps.json
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\WikiApi.runtimeconfig.json
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\WikiApi.pdb
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.AspNetCore.OpenApi.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.Abstractions.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.Logging.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.Protocols.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.IdentityModel.Tokens.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\Microsoft.OpenApi.dll
+E:\projet\wiki_bis\WikiApi\bin\Release\net10.0\publish\System.IdentityModel.Tokens.Jwt.dll
